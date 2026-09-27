@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HitchBook — Support</title>
+<meta name="description" content="Help with HitchBook, the rotation calendar and hours ledger for iPhone. No account, no server.">
+<style>
+  :root { --paper:#f7f5f2; --card:#fefdfb; --ink:#1c1b19; --soft:#5c5a55; --faint:#8a8781; --accent:#16305b; --teal:#0f766e; --line:#e3e0d9; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 ui-serif, Georgia, "Times New Roman", serif; }
+  .wrap { max-width:44rem; margin:0 auto; padding:3.5rem 1.5rem 6rem; }
+  header { border-bottom:1px solid var(--line); padding-bottom:1.5rem; margin-bottom:2.25rem; }
+  .eyebrow { font:700 11px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:.9rem; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 .6rem; font-weight:600; letter-spacing:-.01em; }
+  .stamp { font:13px/1.5 ui-sans-serif, system-ui, sans-serif; color:var(--faint); }
+  h2 { font:600 1.05rem/1.4 ui-sans-serif, system-ui, sans-serif; margin:2.2rem 0 .5rem; }
+  p { margin:0 0 1rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.25rem; margin:1.5rem 0; }
+  .card p:last-child { margin-bottom:0; }
+  a { color:var(--accent); }
+  em { font-style:normal; border-bottom:1px solid var(--line); }
+  .short { font:14px/1.6 ui-sans-serif, system-ui, sans-serif; color:var(--soft); }
+  footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">HitchBook</div>
+  <h1>Support</h1>
+  <p class="stamp">HitchBook for iPhone · one email address, answered by the person who wrote the app.</p>
+</header>
+
+<div class="card">
+  <p class="short"><strong>There is no account to reset.</strong> HitchBook has no server and no sign-in, so most support questions are really questions about how the app behaves. The answers below cover what people actually write in, and they live here rather than behind a ticket on purpose.</p>
+</div>
+
+<h2>I paid and it is asking again</h2>
+<p>The $4.99 unlock is tied to your Apple Account, not to the app or to this website. Open HitchBook's <em>Settings</em> tab and tap <em>Restore purchase</em>. If you reinstalled onto a different Apple Account, restore will not find it — the purchase lives wherever the original receipt does, and HitchBook cannot see across accounts.</p>
+
+<h2>What is free, and what the unlock buys</h2>
+<p>One rotation rule and this year's calendar are free, permanently. The unlock adds a second and further rotations, browsing more than one year ahead, per-day notes and overrides, and the hours ledger with its CSV export. It is a single purchase. There is no subscription, no trial clock, and nothing that expires.</p>
+
+<h2>The calendar has a day wrong</h2>
+<p>Nine times out of ten the anchor date is the cause rather than the arithmetic. Open the rotation and check <em>Anchor date</em> and <em>That date is the</em> — the pattern repeats from that one day forwards and backwards, so if the anchor is a day off, every hitch after it is a day off too. To fix a single day without disturbing the pattern, open that day and set it to <em>Off</em> or <em>Vacation</em>; the override is remembered for that date and the run either side keeps counting.</p>
+
+<h2>Does my schedule go anywhere?</h2>
+<p>No. Rotations, notes and hours are written to one file inside HitchBook's own storage on your iPhone. The app requests no network permission, so it cannot upload them even if you asked it to. If you want a copy off the phone you have to start it yourself: <em>Export backup file</em> on the Settings tab, or <em>Export CSV</em> on the Hours tab.</p>
+
+<h2>Changing phones</h2>
+<p>Export the backup file first, then on the new phone use <em>Restore from file</em> on the Settings tab. iCloud's own app migration usually carries the file across on its own, but the export takes ten seconds and is the only copy that survives a botched migration. The unlock does not need to be moved — <em>Restore purchase</em> picks it up from your Apple Account.</p>
+
+<h2>Something else</h2>
+<p>Write to <a href="mailto:hangzhou.gxm@gmail.com">hangzhou.gxm@gmail.com</a>. Include roughly what your rotation pattern is and what the calendar showed instead; that is usually enough to tell a bug from an anchor-date problem without a back-and-forth.</p>
+
+<footer>
+  <p class="short">HitchBook · version 1.0 · iPhone only.<br>
+  <a href="./privacy.html">Privacy policy</a> — what the app does and does not touch.</p>
+</footer>
+</div>
+</body>
+</html>
